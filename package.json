@@ -1,12 +1,18 @@
 {
   "name": "@jqhxnn/terminalapp",
   "version": "1.0.0",
-  "description": "A simple terminal app",
+  "description": "A simple snake terminal app",
   "main": "index.js",
   "bin": {
-    "tapp": "./index.js"
+    "snake": "./index.js"
   },
-  "keywords": [],
+  "keywords": [
+    "snake",
+    "cli-snake",
+    "game",
+    "fun",
+    "terminal game"
+  ],
   "author": "Jqhxnn",
   "license": "MIT",
   "type": "commonjs"
