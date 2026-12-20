@@ -1,0 +1,13 @@
+{
+  "name": "@jqhxnn/terminalapp",
+  "version": "1.0.0",
+  "description": "A simple terminal app",
+  "main": "index.js",
+  "bin": {
+    "tapp": "./index.js"
+  },
+  "keywords": [],
+  "author": "Jqhxnn",
+  "license": "MIT",
+  "type": "commonjs"
+}
