@@ -1,5 +1,5 @@
 {
-  "name": "@jqhxnn/terminalapp",
+  "name": "@jqhxnn/snake",
   "version": "1.0.0",
   "description": "A simple snake terminal app",
   "main": "index.js",
