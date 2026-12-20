@@ -4,7 +4,7 @@
   "description": "A simple snake terminal app",
   "main": "index.js",
   "bin": {
-    "snake": "./index.js"
+    "snake": "index.js"
   },
   "keywords": [
     "snake",
@@ -15,5 +15,16 @@
   ],
   "author": "Jqhxnn",
   "license": "MIT",
-  "type": "commonjs"
+  "type": "commonjs",
+  "scripts": {
+    "test": "snake"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Jqhxnn/cli-snake.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Jqhxnn/cli-snake/issues"
+  },
+  "homepage": "https://github.com/Jqhxnn/cli-snake#readme"
 }
